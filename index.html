@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dịch Vụ Học Tập & Sáng Tạo</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f8; color: #333; }
+    header { background: linear-gradient(90deg, #0077b6, #00b4d8); padding: 20px; color: white; text-align: center; }
+    header h1 { margin: 0; font-size: 28px; }
+    header p { font-size: 16px; }
+    nav { background: #023e8a; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 10px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+
+    section { padding: 20px; max-width: 1000px; margin: auto; }
+    h2 { border-left: 5px solid #0077b6; padding-left: 10px; color: #0077b6; }
+
+    .price-table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+    .price-table th, .price-table td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+    .price-table th { background: #0077b6; color: white; }
+    .price-table tr:nth-child(even) { background: #f9f9f9; }
+    .price-table tr:hover { background: #e3f2fd; }
+
+    .cta { text-align: center; margin: 30px 0; }
+    .cta a { background: #ff6f00; color: white; padding: 15px 25px; text-decoration: none; border-radius: 8px; font-size: 18px; }
+    .cta a:hover { background: #e65100; }
+
+    .reviews { margin-top: 30px; }
+    .review { background: white; padding: 15px; border-radius: 8px; margin-bottom: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    .stars { color: gold; margin-bottom: 5px; }
+
+    .note { background: #fff3cd; padding: 15px; border-radius: 5px; margin-top: 20px; border-left: 5px solid #ffc107; }
+
+    footer { background: #023e8a; color: white; text-align: center; padding: 15px; margin-top: 40px; }
+</style>
+</head>
+<body>
+
+<header>
+    <h1><i class="fas fa-lightbulb"></i> DỊCH VỤ HỖ TRỢ HỌC TẬP & SÁNG TẠO</h1>
+    <p>Giải bài tập - Làm PowerPoint - Viết code - Ghép giọng AI - Nội dung sáng tạo</p>
+</header>
+
+<nav>
+    <a href="#services"><i class="fas fa-cogs"></i> Dịch Vụ</a>
+    <a href="#prices"><i class="fas fa-tags"></i> Bảng Giá</a>
+    <a href="#reviews"><i class="fas fa-comments"></i> Đánh Giá</a>
+    <a href="https://zalo.me/0799457172" target="_blank"><i class="fas fa-phone-alt"></i> Liên Hệ</a>
+</nav>
+
+<section id="services">
+    <h2><i class="fas fa-cogs"></i> Dịch Vụ Cung Cấp</h2>
+    <ul>
+        <li>📚 Giải bài tập cơ bản & nâng cao (có giải thích)</li>
+        <li>💻 Sửa lỗi code, lập trình web HTML mức trung</li>
+        <li>🎨 Làm PowerPoint (cơ bản & nâng cao)</li>
+        <li>🎤 Ghép giọng AI</li>
+        <li>🔍 Tìm kiếm & tổng hợp thông tin chuyên sâu</li>
+        <li>📰 Bài viết hay, mẹo học tập & sáng tạo</li>
+    </ul>
+</section>
+
+<section id="prices">
+    <h2><i class="fas fa-tags"></i> Bảng Giá</h2>
+    <table class="price-table">
+        <tr>
+            <th>Dịch vụ</th>
+            <th>Giá</th>
+        </tr>
+        <tr>
+            <td>Giải bài tập cơ bản</td>
+            <td>5K/bài | Trên 10 bài: 3K/câu | 20 câu: 50K</td>
+        </tr>
+        <tr>
+            <td>Giải bài tập nâng cao</td>
+            <td>10K - 30K/bài (tùy độ khó)</td>
+        </tr>
+        <tr>
+            <td>Làm PowerPoint đơn giản</td>
+            <td>8K/slide</td>
+        </tr>
+        <tr>
+            <td>Làm PowerPoint nâng cao</td>
+            <td>15K - 30K/slide</td>
+        </tr>
+        <tr>
+            <td>Ghép giọng AI</td>
+            <td>Dưới 3 phút: 10K | ~10 phút: 30K</td>
+        </tr>
+        <tr>
+            <td>Tìm kiếm & tổng hợp thông tin</td>
+            <td>1 chủ đề: 15K - 30K | 2-4 trang: 20K - 50K</td>
+        </tr>
+    </table>
+</section>
+
+<section class="note">
+    <b>📌 Lưu ý:</b> Trang web chủ yếu hỗ trợ buổi chiều - tối. Một số bài nâng cao có thể không chính xác 100% nhưng sẽ giải thích rõ cách làm.
+</section>
+
+<section id="reviews" class="reviews">
+    <h2><i class="fas fa-comments"></i> Đánh Giá Khách Hàng</h2>
+    <div class="review">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <b>Vũ Ngọc Anh:</b> "Đặt bài Tin nâng cao, tuy không đảm bảo 100% nhưng giải thích rất rõ ràng, dễ hiểu."
+    </div>
+    <div class="review">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <b>Hoàng Thanh Tùng:</b> "Giao bài đúng hẹn, giá rẻ, hỗ trợ nhiệt tình. Phù hợp cho học sinh, sinh viên."
+    </div>
+    <div class="review">
+        <div class="stars">⭐⭐⭐⭐</div>
+        <b>Nguyễn Minh Phúc:</b> "Dịch vụ tốt, giao nhanh. Sẽ ủng hộ lâu dài."
+    </div>
+</section>
+
+<div class="cta">
+    <a href="https://zalo.me/0799457172" target="_blank"><i class="fas fa-hand-point-right"></i> Liên Hệ Ngay</a>
+</div>
+
+<footer>
+    &copy; 2025 Dịch Vụ Học Tập & Sáng Tạo | Liên hệ: 0799457172
+</footer>
+
+</body>
+</html>
